@@ -1,0 +1,12 @@
+---
+- name: First Basic PB
+  hosts: localhost
+  connection: local
+
+  tasks:
+    - name: Test Connectivity
+      ping:
+
+    - name: Print Output
+      debug:
+        msg: "Alright!!"
